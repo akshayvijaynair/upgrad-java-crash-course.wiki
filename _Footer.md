@@ -1,0 +1,2 @@
+Links:
+ - The gold standard of java is v8/ JDK8, which was released in 2014. Since then there have been many updates. the vast majority of dev work still happens in JDK 8. We'll talk about the why later. Right now be aware of all the updates to the JDK since. Some of these new updates are important: https://reflectoring.io/java-release-notes/
