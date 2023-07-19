@@ -9,7 +9,7 @@ The process of doing so is known as **variable declaration.**
 ## Why do we need variables types?
 We need to tell the program beforehand what kind of information we will be storing in a variable so that the program knows how much space it needs to allocate for storing that information. 
 
-# Data Types [[1](# References)]
+# Data Types
 
 Data types are divided into two groups:
 
@@ -26,6 +26,8 @@ float | 4 bytes | Stores fractional numbers. Sufficient for storing 6 to 7 decim
 double | 8 bytes | Stores fractional numbers. Sufficient for storing 15 decimal digits
 boolean | 1 bit | Stores true or false values
 char | 2 bytes | Stores a single character/letter or ASCII values
+
+[[1](# References)]
 
 #### References
 1. https://www.w3schools.com/java/java_data_types.asp
