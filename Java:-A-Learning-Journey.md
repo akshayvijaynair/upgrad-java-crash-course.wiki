@@ -26,6 +26,9 @@ The JRE builds a runtime environment where you can execute the Java programs. It
 ### JDK (Java Development Kit)
 You’d use the JDK to develop Java apps and programs. It is a [software development](https://www.upgrad.com/blog/software-development-project-ideas-topics-for-beginners/) environment and contains multiple development tools including the JRE, a compiler, an interpreter, a documentation generator, and an archiver with others.
 
+## Sites for quick refreshers
+1. https://www.w3schools.com/java/default.asp
+
 ##### References
 1. https://aws.amazon.com/what-is/java/
 2. https://www.upgrad.com/blog/java-architecture-components-explained/
