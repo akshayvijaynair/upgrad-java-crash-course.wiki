@@ -13,8 +13,8 @@ We need to tell the program beforehand what kind of information we will be stori
 
 Data types are divided into two groups:
 
-Primitive data types - includes `byte`, `short`, `int`, `long`, `float`, `double`, `boolean` and `char`
-Non-primitive data types - such as `String`, `Arrays`and Classes
+- Primitive data types - includes `byte`, `short`, `int`, `long`, `float`, `double`, `boolean` and `char`
+- Non-primitive data types - such as `String`, `Arrays`and Classes
 
 Data Type | Size | Description
 -- | -- | --
